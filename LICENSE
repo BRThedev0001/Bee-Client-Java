@@ -1,0 +1,78 @@
+BEE CLIENT JAVA - LICENCA PROPRIETARIA (RASCUNHO PARA REVISAO)
+Documento versao 0.1 - rascunho
+
+AVISO IMPORTANTE
+Este texto foi preparado pelo mantenedor tecnico como ponto de partida. Ele NAO e aconselhamento
+juridico e NAO declara, atribui nem transfere titularidade de direitos. Os campos marcados como
+[A DEFINIR] precisam ser preenchidos pelos titulares reais, conforme o acordo efetivamente
+estabelecido entre os colaboradores e os direitos de terceiros, de preferencia com revisao de um
+profissional habilitado. Enquanto houver campos [A DEFINIR], nenhuma permissao alem das expressamente
+concedidas por escrito pelos titulares deve ser presumida.
+
+1. TITULARES DOS DIREITOS
+   Titular(es) do codigo-fonte e do JAR: [A DEFINIR - nome(s)/organizacao(oes) que, por acordo
+   documentado entre os colaboradores, detem os direitos sobre a edicao Java].
+   Titular(es) da marca e da identidade visual "Bee": [A DEFINIR].
+   Este documento nao presume que qualquer pessoa citada na secao 2 seja titular de direitos.
+
+2. AUTORIA E CREDITOS
+   Os registros de autoria estao em CREDITS.md e nos metadados do mod (fabric.mod.json).
+   BRThedev esta identificado como desenvolvedor da edicao Java do Bee Client. O detalhamento das
+   contribuicoes de cada pessoa deve ser mantido em CREDITS.md pelos titulares.
+   Os avisos de autoria e de propriedade intelectual NAO podem ser removidos, alterados ou falsificados.
+
+3. DEFINICOES
+   "Software": o Bee Client Java, incluindo codigo-fonte, JAR, recursos graficos e documentacao.
+   "JAR Oficial": arquivo .jar distribuido pelos titulares, preferencialmente assinado digitalmente.
+   "Codigo-Fonte": o projeto-fonte privado do Software.
+   "Obra Derivada": qualquer modificacao, adaptacao, traducao, fork ou versao baseada no Software.
+
+4. PERMISSAO DE USO
+   Sujeito a este documento, os titulares concedem a quem receber o JAR Oficial diretamente deles, ou de
+   canal por eles autorizado, uma licenca pessoal, nao exclusiva, intransferivel e revogavel para
+   instalar e usar o JAR Oficial no Minecraft Java Edition, para fins nao comerciais e em conformidade
+   com o EULA do Minecraft e com as regras de cada servidor onde for usado.
+   Quem pode receber o JAR (publico geral ou grupo restrito): [A DEFINIR].
+
+5. RESTRICOES
+   Sem autorizacao previa e por escrito dos titulares, e proibido:
+   a) modificar, descompilar, desmontar ou fazer engenharia reversa do Software, salvo na medida em que
+      a lei aplicavel permita expressamente, nao obstante esta restricao;
+   b) redistribuir, sublicenciar, vender, alugar ou hospedar o Software ou o JAR em qualquer canal;
+   c) publicar Obras Derivadas ou versoes modificadas;
+   d) remover ou alterar creditos, avisos, assinaturas digitais ou identificacao de versao;
+   e) apresentar o Software como codigo aberto ou reivindicar sua autoria;
+   f) extrair e reutilizar a marca, o logotipo e demais recursos graficos fora do Software.
+   O acesso ao JAR nao autoriza, por si so, nenhuma das condutas acima.
+
+6. CODIGO-FONTE
+   O Codigo-Fonte e confidencial e nao e publicado. O acesso depende de autorizacao escrita dos titulares.
+   O JAR Oficial nao inclui o Codigo-Fonte.
+
+7. OBRAS DERIVADAS E VERSOES MODIFICADAS
+   Dependem de autorizacao escrita dos titulares, que podera exigir: preservacao de todos os creditos,
+   identificacao clara de que se trata de versao nao oficial, e proibicao de uso da marca "Bee".
+
+8. EXPLORACAO COMERCIAL
+   Qualquer uso comercial (venda, assinatura, monetizacao, inclusao em pacotes pagos) exige autorizacao
+   escrita dos titulares. Condicoes comerciais: [A DEFINIR].
+
+9. CONCESSAO E ENCERRAMENTO DE AUTORIZACOES
+   Autorizacoes alem das previstas neste documento so valem se concedidas por escrito pelos titulares e
+   podem ser limitadas no tempo ou no escopo. As permissoes deste documento terminam automaticamente
+   em caso de violacao, e os titulares podem revoga-las mediante aviso. Ao termino, o usuario deve
+   cessar o uso e apagar as copias do Software. Mecanismos tecnicos do Software nao devem inutilizar o
+   client automaticamente; o encerramento e uma questao contratual, nao tecnica.
+
+10. COMPONENTES DE TERCEIROS
+    O Software depende de Minecraft (Mojang/Microsoft), Fabric Loader e Fabric API, que NAO sao
+    distribuidos no JAR e seguem suas proprias licencas. Este documento nao altera esses direitos.
+    Direitos sobre o logotipo e as artes do projeto: [A DEFINIR].
+
+11. SEM GARANTIA
+    O Software e fornecido "no estado em que se encontra", sem garantias de qualquer tipo. Os titulares
+    nao respondem por danos decorrentes do uso, incluindo sancoes aplicadas por servidores. O uso em
+    servidores que nao autorizem modificacoes e de responsabilidade exclusiva do usuario.
+
+12. DISPOSICOES GERAIS
+    Lei aplicavel e foro: [A DEFINIR].

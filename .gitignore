@@ -1,0 +1,14 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+out/
+
+# segredos e chaves de assinatura: NUNCA versionar
+*.jks
+*.p12
+*.pfx
+*.keystore
+.env
+secrets/
